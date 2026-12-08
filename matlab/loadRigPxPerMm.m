@@ -5,7 +5,7 @@ rigPxPerMm = [  % ALL UPDATED 10/15/26
              49.7 45.0;  % rig 1
              53.5 51.3;  % rig 2
              45.8 52.3;  % rig 3
-             50.4 44.5;  % rig 4
+             50.4 50.7;  % rig 4 - old 44.5 for R eye - updated 10/21/26
              49.0 56.0;  % rig 5
              45.7 49.2;  % rig 6  - updated 10/16/26
              46.9 45.0;  % rig 7

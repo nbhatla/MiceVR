@@ -21,7 +21,8 @@ function [normLeftSightRate, normRightSightRate, leftBlindRate, rightBlindRate, 
 
 
 actionsFolderLocal = '.\';
-actionsFolderUCB = getPathActionsFolder();
+actionsFolderIAM = getPathActionsFolder();
+actionsFolderUCB = 'C:\Users\nikhi\UCB\data-actions\';
 actionsFolderUCSF = 'C:\Users\nikhi\UCSF\data\';
 
 % X locs of 2-choice, 3-chioce and 4-choice worlds
@@ -84,7 +85,9 @@ leftStimStraightErrorsMap = containers.Map();
 rightStimStraightErrorsMap = containers.Map();
 
 % First, find all the filenames to read in
-if (loc == 'UCB')
+if (loc == 'IAM')
+    actionsFolder = actionsFolderIAM;
+elseif (loc == 'UCB')
     actionsFolder = actionsFolderUCB;
 elseif (loc == 'UCSF')
     actionsFolder = actionsFolderUCSF;
